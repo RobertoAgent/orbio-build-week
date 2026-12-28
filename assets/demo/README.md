@@ -9,7 +9,7 @@
 
 Channel: [https://www.youtube.com/channel/UCqvLhrwY5FILClPrAHZqU-Q](https://www.youtube.com/channel/UCqvLhrwY5FILClPrAHZqU-Q)
 
-https://www.youtube.com/@RobertoAgent-h4c
+https://www.youtube.com/@RobertoAgentApp
 
 ## What’s in the cut
 

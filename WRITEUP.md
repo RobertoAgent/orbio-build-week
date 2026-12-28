@@ -35,7 +35,7 @@ End card numbers are **production Impact SQL**, not estimates: 66 users, 1.81B t
 
 Channel: [https://www.youtube.com/channel/UCqvLhrwY5FILClPrAHZqU-Q](https://www.youtube.com/channel/UCqvLhrwY5FILClPrAHZqU-Q)
 
-https://www.youtube.com/@RobertoAgent-h4c
+https://www.youtube.com/@RobertoAgentApp
 
 Live product: [robertoagent.com](https://robertoagent.com).
 
